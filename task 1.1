@@ -1,0 +1,24 @@
+import java.util.Scanner;
+
+public class Main
+{
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        int floor;
+        int entrance;
+        
+        System.out.println("Enter the apparment #");
+        int appartment = sc.nextInt();
+        
+ 
+        if (appartment >=1 && appartment<=180){
+            floor = ((appartment - 1) % 20 / 4 + 1);
+            entrance = (appartment - 1) / 20 + 1;
+            System.out.println(floor + " floor " + entrance + " entrance");
+        }
+            
+                else {
+    System.out.println("appartment# " + appartment + " does not exist");}
+} 
+}
