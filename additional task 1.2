@@ -1,0 +1,37 @@
+import java.util.Scanner;
+
+public class Main
+{
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter 6 digit number");
+        
+        int a = sc.nextInt();
+        int b1;
+        int b2;
+        int c1;
+        int c2;
+        int e1;
+        int e2;
+        
+        if (a >=100000 && a <= 999999) {
+            b1 = a / 100000; 
+            b2 = (a / 10000) % 10;
+            c1 = (a / 1000) % 10;
+            c2 = (a / 100) % 10;
+            e1 = (a / 10) % 10;
+            e2 = a % 10;
+            if (b1 == e2 && b2 == e1 && c1 == c2) {
+                System.out.println(a + " is polindrom");
+            } else {
+                System.out.println(a + "  is not polindrom");
+            }
+        
+        }
+       
+       else {
+        System.out.println("Bag number");
+    
+    }
+} 
+} 
