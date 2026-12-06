@@ -1,0 +1,23 @@
+import java.util.Scanner;
+
+public class Main {
+
+    public static void  main (String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        int r = 4;
+        System.out.println("Enter two coordinats");
+        int x = sc.nextInt();
+        int y = sc.nextInt();
+
+        if ((x*x) + (y*y) == r*r) {
+            System.out.println("On the circle");
+        } else if ((x*x) + (y*y) < r * r) {
+            System.out.println("Inside the circle");
+        } else if ((x*x) + (y*y) > r * r) {
+            System.out.println("Out of the circle");
+        }
+
+    }
+
+}
