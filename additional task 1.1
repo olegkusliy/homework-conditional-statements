@@ -1,0 +1,31 @@
+import java.util.Scanner;
+
+public class Main
+{
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter 4 digit number");
+        
+        int a = sc.nextInt();
+        int b1;
+        int b2;
+        int c1;
+        int c2;
+        
+        if (a >= 1000 && a<=9999) {
+           b1 = a / 1000;
+           b2 = (a / 100) % 10;   
+           c1 = (a / 10) % 10;
+           c2 = a % 10;
+           if ((b1 + b2) == (c1+c2)) {
+               System.out.println(a + " is a lucky number");
+           } else {
+               System.out.println(a + " is not a lucjy number");
+           }
+        }
+      
+        else {
+            System.out.println("A number should countain 4 digits");
+        }
+    } 
+}
